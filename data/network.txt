@@ -1,0 +1,16 @@
+F 1 "Pune Manufacturing Plant" 500
+F 2 "Surat Assembly Facility" 400
+W 3 "Ahmedabad Distribution Hub" 500 50 2
+W 4 "Mumbai Regional Warehouse" 450 30 3
+S 5 "Vadodara Retail Cluster" 250
+S 6 "Rajkot Retail Cluster" 200
+S 7 "Nashik Retail Cluster" 300
+R 1 3 12 350 1
+R 1 4 18 250 1
+R 2 3 15 250 1
+R 2 4 10 300 1
+R 3 5 7 220 1
+R 3 6 9 200 1
+R 4 6 6 180 1
+R 4 7 8 250 1
+R 3 7 11 150 1
