@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SCNO | Supply Chain Intelligence</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="loginScreen" class="login-shell">
+ <div class="login-art"><div class="brand"><span class="brand-mark">S</span><span>SCNO<span class="brand-sub">SUPPLY CHAIN INTELLIGENCE</span></span></div>
+  <div class="hero-copy"><div class="eyebrow">NETWORK INTELLIGENCE PLATFORM</div><h1>Move goods.<br><em>Not guesswork.</em></h1><p>Plan, monitor and optimize your supply chain network with role-based operational intelligence.</p>
+   <div class="login-features"><span>◈ Network visibility</span><span>↗ Cost optimization</span><span>⌁ Scenario planning</span></div></div>
+  <div class="login-foot">SCNO PLATFORM · VERSION 2.0</div>
+ </div>
+ <div class="login-panel"><div class="login-box"><div class="mobile-brand">SCNO / INTELLIGENCE</div><div class="eyebrow">WELCOME BACK</div><h2>Sign in to your workspace</h2><p class="muted">Use your assigned operational credentials.</p>
+  <form id="loginForm"><label>Username</label><input id="username" autocomplete="username" placeholder="Enter username" required><label>Password</label><input id="password" type="password" autocomplete="current-password" placeholder="Enter password" required><button class="btn primary wide" type="submit">Sign in <span>→</span></button><div id="loginError" class="error"></div></form>
+  <div class="demo-box"><b>Demo access</b><div>Admin: <code>admin / admin123</code></div><div>Analyst: <code>analyst / analyst123</code></div><div>Managers: <code>factory / factory123</code>, <code>warehouse / warehouse123</code>, <code>store / store123</code></div></div>
+ </div><div class="login-legal">Authorized access only · Educational demonstration system</div></div>
+</div>
+<div id="app" class="app hidden">
+ <aside class="sidebar"><div class="side-brand"><span class="brand-mark">S</span><span>SCNO<small>CONTROL TOWER</small></span></div>
+  <div class="workspace-label">WORKSPACE</div><nav id="navigation"></nav>
+  <div class="sidebar-bottom"><div class="system-live"><i></i><span>System operational</span></div><div class="user-mini"><div class="avatar" id="userAvatar">A</div><div class="user-mini-info"><b id="sideName">Administrator</b><small id="sideRole">Admin</small></div><button id="logoutBtn" title="Sign out">↗</button></div></div>
+ </aside>
+ <main class="main-area"><header class="topbar"><div><div class="breadcrumb">SCNO <span>/</span> <b id="pageCrumb">Overview</b></div><h1 id="pageTitle">Network overview</h1></div><div class="top-actions"><span class="date-chip" id="todayDate"></span><span class="connection"><i></i> Connected</span><div class="top-avatar" id="topAvatar">A</div></div></header>
+  <div class="content" id="pageContent"><div class="loading">Loading workspace…</div></div>
+  <footer>SCNO · Supply Chain Network Optimizer <span>Decision support powered by Min-Cost Max-Flow</span></footer>
+ </main>
+</div>
+<div id="toast" class="toast"></div>
+<script src="script.js"></script>
+</body></html>
